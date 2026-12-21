@@ -1,0 +1,42 @@
+{
+  "name": "neuravium",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack --hostname 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start --hostname 127.0.0.1",
+    "lint": "eslint . --max-warnings=0",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "test:data": "python3 -m unittest discover -s tests/data -v",
+    "data:collect": "python3 scripts/data/collect.py",
+    "data:validate": "python3 scripts/data/collect.py --validate",
+    "validate": "npm run test:data && npm run lint && npm run typecheck && npm run build && npm test"
+  },
+  "engines": {
+    "node": ">=24 <25",
+    "npm": ">=11 <12"
+  },
+  "dependencies": {
+    "d3-chord": "^3.0.2",
+    "d3-contour": "^4.0.3",
+    "d3-geo": "^3.1.2",
+    "next": "16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.5.3",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.3"
+  }
+}

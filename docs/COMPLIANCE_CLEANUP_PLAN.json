@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-05",
+  "operation": "inventory only; no deletion or cache rewriting",
+  "files": 11676,
+  "logical_bytes": 20304998018,
+  "allocated_bytes": 20331790336,
+  "version_logical_bytes": 10152499009,
+  "known_referenced_files": 5738,
+  "missing_known_references": 0,
+  "manifests_reviewed": 5,
+  "source_database_fingerprint": {
+    "size": 5988564992,
+    "mtime_ns": 1796460942681925404
+  },
+  "prior_field_audit_fingerprint_matches": true,
+  "referenced_envelopes_with_abstracts": 2699,
+  "field_review_scope": "Reuses prior read-only full-corpus field audit when source fingerprint matches; unrelated legacy caches not semantically reviewed.",
+  "reference_scope": "Processed snapshot manifest sources and full-corpus source ledger; external backups, other ledgers and unrecorded copies not comprehensively enumerated.",
+  "safe_to_delete_files": 0,
+  "deletion_authorized": false,
+  "requirements_before_any_cleanup": [
+    "Complete all-copy/reference/hold review",
+    "Create minimal derivative with original and derivative hashes plus migration audit",
+    "Verify backup and restore of required recovery data",
+    "Assess applicable rights/retention requests",
+    "Obtain explicit user authorization"
+  ]
+}

@@ -1,0 +1,111 @@
+/* Obsidian connectome. Scope prevents analytical evidence views from inheriting HUD layout. */
+.connectome{--ink:#07080d;--panel:#11121dea;--text:#eef0ff;--muted:#9599b2;--gold:#cfb17d;--line:#c2c1ff18;background:#07080d;font-family:"Avenir Next","Segoe UI",sans-serif}
+.connectome .synaptic-atmosphere{position:absolute;inset:0;background:#07080d;pointer-events:none}
+.connectome .network-layer{inset:72px 0 38px;overflow:hidden}
+.connectome .app-header{height:84px;padding:18px 28px;background:#090a10dd;border-bottom:1px solid #b9b5ff0c;backdrop-filter:blur(20px);z-index:10}
+.connectome .wordmark{font-size:23px;gap:11px;letter-spacing:-.8px;color:#d8d6ff;font-weight:550}
+.connectome .wordmark>svg{color:#9c8bff;filter:drop-shadow(0 0 9px #8270ff66)}
+.connectome .wordmark-light{color:#edeaff;font-weight:350}
+.connectome .wordmark small{font-size:9px;letter-spacing:.7px;color:#8a8da5;margin-top:3px}
+.connectome-nav{position:absolute;left:285px;display:flex;align-items:center;gap:23px;color:#81869e;font-size:12px}
+.connectome-nav a[aria-current]{color:#d7d5f6}
+.connectome-nav a:hover{color:#c4b6ff}
+.connectome-nav a[aria-current]:before{content:"";display:inline-block;width:4px;height:4px;background:#9b8af5;box-shadow:0 0 9px #9b8af577;border-radius:50%;margin-right:8px;vertical-align:middle}
+.connectome .coverage-button{margin-left:auto;background:none;border:0;font-size:11px;color:#9195ae;gap:10px;padding:7px 0}
+.connectome .coverage-button:hover{color:#ddd7fa}
+.connectome .pilot-badge{border:1px solid #cfb17d26;background:#cfb17d08;border-radius:20px;padding:5px 9px;color:#bea880;margin:0;font-size:10px}
+.connectome .coverage-button>svg{margin-left:5px;color:#8b90ab}
+.connectome .scene-title{top:auto;bottom:143px;left:32px;z-index:2;max-width:380px;text-shadow:0 2px 14px #07080d}
+.connectome-eyebrow{font-size:11px;color:#8b8da8;display:block;margin-bottom:9px}
+.connectome .scene-title h1{font-family:inherit;font-size:29px;font-weight:450;letter-spacing:-1px;color:#eeecff}
+.connectome .scene-title p{font-size:12px;color:#9698b4;margin-top:9px}
+.connectome .explore-dock{left:50%;top:20px;transform:translateX(-50%);width:370px;max-height:calc(100% - 150px);z-index:12}
+.connectome .search-box{height:43px;max-width:none;padding:0 8px 0 15px;background:#141521bb;border:1px solid #c0b6ff23;border-radius:10px;box-shadow:inset 0 1px 0 #ffffff06,0 8px 30px #0002;gap:10px;backdrop-filter:blur(20px)}
+.connectome .search-box>svg{color:#9692bc;width:17px}
+.connectome .search-box input{font-size:12px;color:#e5e3fa}
+.connectome .search-box input::placeholder{color:#86859f}
+.connectome .search-box:focus-within{border-color:#9d87ff88;box-shadow:0 0 0 3px #8b71ef0a,0 12px 32px #0005}
+.connectome .search-shortcut{font-family:inherit;border:1px solid #a29ac91f;background:#b0a6dd05;color:#8b8fa9;border-radius:4px;padding:3px 5px;white-space:nowrap;font-size:9px}
+.connectome .icon-button:hover,.connectome .icon-button.active{background:#a18bfd12;color:#c3b7ff}
+.connectome .panel{background:#11121dec;border-color:#a99ae929;box-shadow:inset 0 1px 0 #ffffff05,0 18px 60px #0006;backdrop-filter:blur(28px);border-radius:12px}
+.connectome .filter-panel{margin-top:12px;padding:19px 20px;max-height:calc(100svh - 160px);scrollbar-color:#41405c transparent}
+.connectome .panel-heading{color:#c8c6e4;font-size:12px}
+.connectome .text-button{color:#b9a8f4;font-size:11px}
+.connectome .control-label{color:#9a9cb7;font-size:11px;margin-top:19px}
+.connectome select{background:#0c0d17;border-color:#b4abe123;font-size:12px;color:#d6d7ee;padding:10px;border-radius:6px}
+.connectome select:hover{border-color:#8b78c96b}
+.connectome input[type=range]{accent-color:#a08ae6}
+.connectome .range-label strong{color:#b5a2f5}
+.connectome .range-ends{color:#7b7d96;font-size:10px}
+.connectome .view-note,.connectome .neighborhood-note{color:#9596b0;font-size:11px}
+.connectome .list-button{font-size:11px;color:#b4b2d0;padding-top:16px}
+.connectome .search-results{margin-top:12px;max-height:450px}
+.connectome .result-caption{font-size:11px;color:#9391b0;padding:14px 15px 8px}
+.connectome .researcher-result{padding:13px 16px;border-bottom-color:#b5b1e30c}
+.connectome .researcher-result:hover{background:#9d81eb0e}
+.connectome .researcher-result strong{font-size:12px;color:#dcdaf3}
+.connectome .researcher-result small{font-size:10px;color:#9998b2}
+.connectome .vu-marker{width:5px;height:9px;border:0;border-top:2px solid #cfb17d;border-radius:1px;box-shadow:0 -2px 6px #cfb17d22}
+.connectome .external-marker{width:5px;height:5px;background:#8b91c1}
+.connectome .stage-status{left:33px;bottom:109px;font-size:11px;color:#9093b0;gap:9px}
+.connectome .status-dot{background:#a693fa;box-shadow:0 0 7px #9e84f355;width:4px;height:4px}
+.connectome .status-dot.settled{background:#8ac9d7;box-shadow:0 0 7px #67b9da44}
+.connectome .scene-controls{bottom:69px;gap:6px;padding:7px 10px;background:#12131fc9;backdrop-filter:blur(22px);border:1px solid #beb4f325;border-radius:13px;box-shadow:inset 0 1px 0 #ffffff06,0 8px 40px #0004;z-index:4}
+.connectome .scene-controls>.icon-button{width:31px;height:30px;color:#aaa8c5}
+.connectome .scene-controls>span{background:#beb4f325;height:17px;margin:0 3px}
+.connectome .signal-button{border:0;background:none;display:flex;gap:7px;align-items:center;padding:5px 7px;font-size:11px;color:#767b96}
+.connectome .signal-button.active{color:#bcaaff}
+.connectome .interaction-hint{bottom:45px;font-size:9px;color:#8b8fa9}
+.connectome .app-footer{min-height:33px;padding:9px 28px;font-size:9px;color:#8589a5;border-top-color:#c1b8f40b;background:#08090fd9;backdrop-filter:blur(15px)}
+.connectome .app-footer>span:first-child{color:#8e8ca6}
+.connectome .footer-symbol{color:#bba77d;font-size:10px;margin-right:6px}
+.connectome-legend-toggle{position:absolute;right:30px;bottom:93px;display:flex;align-items:center;gap:10px;font-size:11px;color:#a8a5bf;border:1px solid #a99ad71a;background:#11121a96;padding:10px 12px;border-radius:7px;z-index:4}
+.palette-dots{display:flex;gap:3px;align-items:center}.palette-dots i{height:5px;width:5px;border-radius:50%;background:#9071ee;box-shadow:0 0 7px #9071ee44}.palette-dots i:nth-child(2){background:#6cbde2}.palette-dots i:nth-child(3){background:#bb81ee}
+.connectome .discipline-key{right:29px;bottom:146px;width:280px;padding:17px 19px;z-index:8}
+.connectome .legend-hint{font-size:11px;line-height:1.8;color:#9693ae;margin:14px 0 20px}
+.connectome .affiliation-key{font-size:10px;color:#aaa8c1;gap:12px;margin-bottom:19px}
+.connectome .discipline-key summary{font-size:11px;color:#bbb8d2}
+.connectome .legend-item{font-size:11px;padding:9px 0;color:#b0adc9}
+.connectome .legend-scroll{max-height:190px}.connectome .legend-method{color:#9691af;font-size:10px;line-height:1.8;max-width:none}
+.connectome .node-label{max-width:240px;text-overflow:ellipsis;overflow:hidden;background:#151522dc;border:1px solid #a79bd03f;border-radius:6px;color:#f1ecff;font-size:12px;padding:8px 12px;backdrop-filter:blur(16px)}
+.neural-cluster-label{position:absolute;top:0;left:0;pointer-events:none;text-shadow:0 0 12px #07080d,0 2px 4px #07080d;color:#c0bedb;font-size:12px;letter-spacing:.05px;white-space:nowrap;max-width:200px;transform:translate(-2000px,-2000px)}
+.neural-cluster-label span{display:block;text-overflow:ellipsis;overflow:hidden}.neural-cluster-label small{display:block;font-size:9px;color:#817d9e;margin-top:4px}.neural-cluster-label[hidden]{display:none}
+.connectome .profile{right:24px;top:103px;bottom:70px;width:345px;border-radius:13px;scrollbar-color:#44415c transparent}
+.connectome .profile>.panel-heading{background:#14141ff5;font-size:11px;padding:14px 18px}
+.connectome .profile-intro{padding:22px}
+.connectome .researcher-glyph{background:#a595e80b;border-color:#a595e829;font-family:inherit;font-size:15px}
+.connectome .profile h2{font-family:inherit;font-size:25px;letter-spacing:-.5px;line-height:1.3;font-weight:450;color:#edeaff}
+.connectome .affiliation-tag{font-size:10px}.connectome .field-caption{font-size:11px;color:#a6a2c0;line-height:1.6}
+.connectome .profile-note{font-size:10px;line-height:1.8;color:#9994b2}
+.connectome .profile-metrics strong{font-size:27px;color:#e5e2f8}.connectome .profile-metrics>span{font-size:10px;color:#a19ab7}
+.connectome .primary-button{background:#9470e81a;border-color:#aa88ee38;color:#d5c1ff;font-size:12px;border-radius:7px;padding:11px}
+.connectome .primary-button:hover{border-color:#aa88ee88;background:#9470e829}
+.connectome .source-link{font-size:11px;color:#a5a0bf}.connectome .affiliations{font-size:11px;color:#b3acc8}.connectome .affiliations p{font-size:10px;color:#a098b7}
+.connectome .topic-tags span{border-color:#a596dd20;border-radius:5px;background:#a596dd04;font-size:10px;color:#a39aba;padding:5px 7px}
+.connectome .profile-tabs{top:53px;background:#14141ff5;border-bottom-color:#a596dd20}.connectome .profile-tabs button{font-size:11px;color:#9289a9}
+.connectome .profile-tabs button[aria-selected=true]{color:#c7adff;border-bottom-color:#b59ae9}
+.connectome .profile-results{padding-inline:21px}.connectome .publication>a{font-family:inherit;font-size:12px;line-height:1.8;color:#ccc7e3}
+.connectome .publication-meta{font-size:10px;color:#9690af}.connectome .publication p{font-size:10px;color:#9389ac;line-height:1.8}
+.connectome .coverage-panel{top:91px;right:23px;width:380px;padding:18px 23px;max-height:calc(100svh - 145px)}
+.connectome .coverage-panel h2{font-family:inherit;font-size:25px;font-weight:450;color:#e2dcf7;letter-spacing:-.5px}
+.connectome .coverage-panel p{font-size:12px;color:#a09ab7;line-height:1.8}.connectome .coverage-grid dt{font-size:10px;color:#9990b0}.connectome .coverage-grid dd{color:#ded6f0}
+.connectome .graphics-error,.connectome .stage-message{color:#bdb5d1}.connectome .graphics-error{background:#171523;border-color:#9b80c74d}.connectome .loading-orbit span{border-color:#8e6ae126;border-top-color:#a38eea}
+.connectome button:focus-visible,.connectome a:focus-visible,.connectome input:focus-visible,.connectome select:focus-visible{outline-color:#b8a2ff}
+.connectome .skip-link{z-index:40;background:#141322;color:#d9ccff}
+@media(min-width:1650px){.connectome .explore-dock{width:440px}.connectome .scene-title{left:40px;bottom:156px}.connectome .scene-title h1{font-size:32px}.connectome .stage-status{left:41px;bottom:120px}.connectome .app-header{padding-inline:36px}.connectome-nav{left:310px}}
+@media(max-width:1250px){.connectome-nav{left:258px;gap:15px;font-size:11px}.connectome-nav a:last-child{display:none}.connectome .explore-dock{width:340px;left:54%}.connectome .coverage-button>span:nth-child(2){display:none}.connectome .scene-title{max-width:300px}}
+@media(max-width:950px){.connectome-nav{display:none}.connectome .explore-dock{width:330px;left:54%}.connectome .wordmark{font-size:21px}.connectome .coverage-button>.pilot-badge{display:none}.connectome .app-header{padding-inline:23px}.connectome .discipline-key{width:250px}.connectome .scene-title h1{font-size:26px}}
+@media(max-width:700px){.connectome{height:100svh;min-height:560px}.connectome .app-header{height:78px;padding:16px 19px}.connectome .wordmark{font-size:22px;gap:9px}.connectome .wordmark svg{width:29px;height:29px}.connectome .wordmark small{font-size:8px;letter-spacing:.4px}.connectome .coverage-button{font-size:0;width:32px;padding:6px;justify-content:center}.connectome .coverage-button>svg{width:18px;margin:0}.connectome .explore-dock{left:16px;right:16px;top:89px;width:auto;transform:none;max-height:calc(100% - 165px)}.connectome .search-box{max-width:none;height:43px}.connectome .filter-panel,.connectome .search-results{max-width:none;max-height:calc(100svh - 220px)}.connectome .network-layer{inset:134px 0 35px}.connectome .scene-title{top:auto;left:21px;bottom:164px;max-width:280px}.connectome-eyebrow{font-size:10px;margin-bottom:6px}.connectome .scene-title h1{font-size:24px}.connectome .scene-title p{font-size:10px;margin-top:7px}.connectome .stage-status{bottom:126px;left:22px;font-size:9px;max-width:260px;gap:5px;flex-wrap:wrap}.connectome .stage-status>span:last-child{flex-basis:100%;font-size:9px}.connectome .scene-controls{bottom:64px;gap:4px;padding:6px 8px;border-radius:11px}.connectome .scene-controls>.icon-button{width:28px;height:28px}.connectome .signal-button{font-size:10px;gap:5px;padding-inline:4px}.connectome .interaction-hint{bottom:43px;font-size:8px}.connectome .app-footer{padding:8px 12px;font-size:8px;min-height:32px}.connectome-legend-toggle{right:18px;bottom:139px;font-size:0;padding:9px;gap:0;border-radius:7px}.connectome-legend-toggle>svg{display:none}.connectome .discipline-key{right:14px;left:14px;bottom:185px;width:auto;max-height:calc(100svh - 335px);overflow:auto}.connectome .discipline-key details{display:block}.connectome .discipline-key .legend-hint,.connectome .discipline-key .legend-method{display:block}.connectome .affiliation-key{font-size:10px;margin-bottom:15px}.connectome .profile{top:145px;bottom:116px;left:12px;right:12px;width:auto}.connectome .profile h2{font-size:23px}.connectome .profile-intro{padding:19px 21px}.connectome .coverage-panel{top:145px;left:12px;right:12px;width:auto;max-height:calc(100svh - 195px)}.connectome .profile-note{max-width:unset}.connectome .scene-controls~.interaction-hint{color:#9290ac}.connectome.has-selection .scene-title,.connectome.has-selection .stage-status{visibility:hidden}}
+/* Retained evidence tools share the obsidian identity; no terrain is exposed. */
+.obs-neural{--obs-ink:#07080d;--obs-text:#e9e5fa;--obs-muted:#a29ab9;--obs-gold:#b5a0de;font-family:"Avenir Next","Segoe UI",sans-serif}
+.obs-neural .observatory-header{height:84px;background:#090a10;border-bottom-color:#b9b5ff12}
+.obs-neural .atlas-wordmark{color:#b4a2f4}.obs-neural .atlas-wordmark svg{filter:drop-shadow(0 0 7px #8d73de44)}.obs-neural .atlas-wordmark small{color:#8c829e}
+.obs-neural .atlas-navigation a{font-size:12px;color:#9b94af}.obs-neural .atlas-navigation a[aria-current]{color:#d3c3fa;border-bottom-color:#a38cdb}.obs-neural .atlas-navigation a:hover{color:#d3c3fa}
+.obs-neural h1{font-family:inherit;font-weight:450;font-size:37px;line-height:1.17;letter-spacing:-1px}.obs-neural .analysis-heading>p:not(.section-kicker){font-size:12px;color:#a398b4}
+.obs-neural .atlas-content{height:calc(100svh - 125px)}.obs-neural .section-kicker{color:#bba8db}.obs-neural .analysis-heading .large-measure{color:#c7b4e7;font-size:40px}
+.obs-neural .evidence-rail h2,.obs-neural .chart-intro h2{font-family:inherit;font-size:24px;font-weight:450;color:#d9cdec}.obs-neural .evidence-rail{border-color:#c7aee71a}.obs-neural .paper-list article>a{font-family:inherit;font-size:12px;color:#c8beda}.obs-neural .paper-meta{color:#9484a8}
+.obs-neural .discovery-person h2{font-family:inherit;font-size:28px;font-weight:450}.obs-neural .atlas-coverage{background:#14121ef5;border-color:#ac95cf2b}.obs-neural .atlas-coverage h2{font-family:inherit;font-size:28px}
+.obs-neural .observatory-footer{background:#09090f;color:#80728e;border-top-color:#c9b1e21b}.obs-neural .pilot-status{color:#a193ae}.obs-neural .chart-caption{color:#9f8fac}.obs-neural .method-note{color:#a190ac!important}
+@media(max-width:850px){.obs-neural .observatory-header{height:110px}.obs-neural .atlas-content{height:calc(100svh - 151px)}.obs-neural h1{font-size:33px}}
+
+@media(max-width:1380px){.connectome-nav a:last-child{display:none}}

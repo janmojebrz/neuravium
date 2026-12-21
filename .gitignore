@@ -1,0 +1,44 @@
+node_modules/
+.next/
+.next-ui-dev/
+.next-ui-build/
+.next-production/
+out/
+coverage/
+.npm-cache/
+*.tsbuildinfo
+.env*
+!.env.example
+*.log
+.DS_Store
+.vercel/
+__pycache__/
+*.py[cod]
+.venv/
+data/raw/*
+!data/raw/.gitkeep
+
+# Local browser/test output; keep intentional docs/performance reports.
+.playwright-mcp/
+playwright-report/
+test-results/
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Preserve all snapshots locally. Only reviewed runtime/test fixtures enter Git.
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/pilot-20261204T154929495326Z/
+!data/processed/expansion-20261205T034639386550Z/
+
+# Private rights/correction case files must never enter Git or public assets.
+data/private/
+data/indexes/
+
+# Production credentials and host-specific approval records never enter Git.
+ops/production/*.env
+ops/production/*.key
+ops/production/*.pem
+ops/production/*.htpasswd
+ops/production/target-review.json

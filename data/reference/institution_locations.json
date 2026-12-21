@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "verified_on": "2026-12-04",
+  "rights_reviewed_on": "2026-12-17",
+  "scope": "Curated representative institution locations only. Not complete geocoding; no country-centroid substitutions. Campus/city precision, not researcher location. Coordinates may use differing source datums and are suitable only for this world-scale view.",
+  "status": "Reviewed presentation subset applied on 2026-12-18; original and recovery references preserved.",
+  "provenance": {
+    "source_path": "data/reference/institution_locations.json",
+    "source_sha256": "82b8ba21cdb71f9b42fb060fecf406bbbb059d1ef649c2c354b181bf4db2bfaa",
+    "method": "Select four existing records unchanged; append rights metadata; no geocoding or new numerical verification.",
+    "withheld": [
+      {
+        "id": "I165779595",
+        "reason": "Restricted website reuse unresolved"
+      },
+      {
+        "id": "I47508984",
+        "reason": "Avoid unresolved ODbL derivative/export scope in the first release"
+      },
+      {
+        "id": "I139264467",
+        "reason": "Avoid unresolved ODbL derivative/export scope in the first release"
+      }
+    ]
+  },
+  "locations": [
+    {
+      "id": "I200719446",
+      "name": "Vanderbilt University",
+      "country": "US",
+      "latitude": 36.16589,
+      "longitude": -86.78444,
+      "precision": "OpenAlex city-level institution location",
+      "source": "snapshot:source_institutions.json#I200719446",
+      "source_url": "https://openalex.org/institutions/I200719446",
+      "rights_provider": "OpenAlex",
+      "rights_license": "CC0-1.0"
+    },
+    {
+      "id": "I901861585",
+      "name": "Vanderbilt University Medical Center",
+      "country": "US",
+      "latitude": 36.16589,
+      "longitude": -86.78444,
+      "precision": "OpenAlex city-level institution location",
+      "source": "snapshot:source_institutions.json#I901861585",
+      "source_url": "https://openalex.org/institutions/I901861585",
+      "rights_provider": "OpenAlex",
+      "rights_license": "CC0-1.0"
+    },
+    {
+      "id": "I185261750",
+      "name": "University of Toronto",
+      "country": "CA",
+      "latitude": 43.660886,
+      "longitude": -79.39596,
+      "precision": "St George campus representative facility; NAD83, world-scale approximation",
+      "source": "Government of Canada NPRI facility 11865, 2022 report, pages 1–2",
+      "source_url": "https://pollution-waste.canada.ca/sradapi/v2/npri/Details/ReportPdf?language=4105&npriId=11865&reportYear=2022",
+      "rights_provider": "Government of Canada NPRI",
+      "rights_license": "Open Government Licence – Canada 2.0"
+    },
+    {
+      "id": "I40120149",
+      "name": "University of Oxford",
+      "country": "GB",
+      "latitude": 51.75659,
+      "longitude": -1.25596,
+      "precision": "Representative central university location",
+      "source": "GeoNames 11524648, coordinates checked via Mapcarta",
+      "source_url": "https://mapcarta.com/35394974",
+      "rights_provider": "GeoNames via Mapcarta",
+      "rights_license": "CC-BY-4.0"
+    }
+  ]
+}

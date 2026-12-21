@@ -1,0 +1,3 @@
+# Coordinate attribution
+
+The accompanying institution_locations.json contains mixed-source coordinates, not a uniformly CC0 dataset. Preserve its source URLs and precision. Rights/credits and unresolved redistribution issues are in [public/geo/ATTRIBUTION.md](../../public/geo/ATTRIBUTION.md) and [docs/LEGAL_AND_COMPLIANCE.md](../../docs/LEGAL_AND_COMPLIANCE.md). OpenStreetMap positions require ODbL attribution; GeoNames requires CC BY 4.0 attribution. NPRI facility-location information is licensed under Open Government Licence–Canada 2.0. Melbourne broader reuse remains unresolved. No coordinate values were changed.

@@ -1,0 +1,18 @@
+/* Functional additions reuse the established workbench surfaces and typography. */
+.intelligence-controls { padding: 12px 28px; flex-wrap: wrap; gap: 12px; }
+.intelligence-workspace .inline-controls { flex-wrap: wrap; gap: 12px; }
+.intelligence-workspace .discovery-main>h2 { font-size: 25px; line-height: 1.4; }
+.vandy-ui[data-interface] .intelligence-workspace .discovery-main p { color: #b9c9e1; font-size: 13px; line-height: 1.85; }
+.intelligence-workspace .compact-select input { background: transparent; border: 0; color: inherit; font: inherit; min-width: 0; width: 235px; max-width: 50vw; outline-offset: 3px; }
+.intelligence-workspace .discovery-main>.compact-select { margin-bottom: 12px; }
+.vandy-ui[data-interface] .intelligence-workspace .discovery-main .method-note { font-size: 13px!important; color: #aebfd8!important; line-height: 1.85; }
+.intelligence-workspace .evidence-columns .discovery-person h2 { font-size: 23px; }
+.intelligence-workspace .discovery-main .compact-select select { max-width: min(330px, 65vw); }
+@media(max-width:700px) {
+  .intelligence-controls { padding-inline: 20px; }
+  .intelligence-workspace .inline-controls { align-items: flex-start; }
+}
+
+.analytical-insight { padding-block: 0 22px; margin-bottom: 22px; border-bottom: 1px solid #9fb7d624; }
+.analytical-insight summary { cursor: pointer; color: #c4d7f4; font-size: 13px; line-height: 1.8; }
+.vandy-ui[data-interface] .analytical-insight .method-note { font-size: 12px!important; color: #aebfd8!important; line-height: 1.85; }

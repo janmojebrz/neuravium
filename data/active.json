@@ -1,0 +1,8 @@
+{
+  "activated_at": "2026-12-10T08:07:17.226110+00:00",
+  "as_of": "2026-12-05",
+  "fallback_snapshot": "expansion-20261205T034639386550Z",
+  "previous_snapshot": "corpus-20261205T094654591091Z",
+  "snapshot": "corpus-20261205T183815549431Z",
+  "validation_report": "data/processed/corpus-20261205T183815549431Z/update-validation.json"
+}

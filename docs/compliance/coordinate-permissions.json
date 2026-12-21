@@ -1,0 +1,72 @@
+{
+  "checked_on": "2026-12-05",
+  "scope": "Permissions register only; no coordinate values or provenance files modified. Representative campus/city points, never personal locations.",
+  "coordinate_reference_sha256": "82b8ba21cdb71f9b42fb060fecf406bbbb059d1ef649c2c354b181bf4db2bfaa",
+  "records": [
+    {
+      "institutions": [
+        "I200719446",
+        "I901861585"
+      ],
+      "provider": "OpenAlex",
+      "license": "CC0-1.0",
+      "status": "metadata-reuse-permitted",
+      "terms": "https://help.openalex.org/access/pricing/",
+      "requirements": "Keep provenance; no endorsement. API access terms separate."
+    },
+    {
+      "institutions": [
+        "I47508984",
+        "I139264467"
+      ],
+      "provider": "OpenStreetMap contributors via Mapcarta",
+      "license": "ODbL-1.0",
+      "status": "attribution-implemented; export-database-scope-review-required",
+      "terms": "https://www.openstreetmap.org/copyright",
+      "requirements": "Preserve credit/link. Assess substantial extraction/derivative vs collective database before database export; no automatic blanket relicensing of research data."
+    },
+    {
+      "institutions": [
+        "I40120149"
+      ],
+      "provider": "GeoNames via Mapcarta",
+      "license": "CC-BY-4.0",
+      "status": "version-verified; attribution-implemented",
+      "terms": "https://download.geonames.org/export/dump/readme.txt",
+      "requirements": "Credit GeoNames and source11524648; link CC BY4; indicate numeric coordinates unchanged and representative-point rendering."
+    },
+    {
+      "institutions": [
+        "I185261750"
+      ],
+      "provider": "Government of Canada NPRI",
+      "license": "Open Government Licence – Canada 2.0",
+      "status": "facility-location-dataset-grant-verified",
+      "terms": "https://open.canada.ca/en/open-government-licence-canada",
+      "catalogue": "https://open.canada.ca/data/dataset/40e01423-7728-429c-ac9d-2954385ccdfb",
+      "catalogue_license_id": "ca-ogl-lgo",
+      "catalogue_title": "Bulk data files for all years – releases, disposals, transfers and facility locations",
+      "resources": [
+        {
+          "name": "NPRI-INRP_GeolocationsGeolocalisation_1993-present.csv",
+          "url": "https://data-donnees.az.ec.gc.ca/api/file?path=%2Fsubstances%2Fplansreports%2Freporting-facilities-pollutant-release-and-transfer-data%2Fbulk-data-files-for-all-years-releases-disposals-transfers-and-facility-locations%2FNPRI-INRP_GeolocationsGeolocalisation_1993-present.csv"
+        }
+      ],
+      "requirements": "Contains information licensed under the Open Government Licence – Canada. Grant covers NPRI facility-location information, not report artwork, logos, third-party rights or personal information; no endorsement. Original 2022 facility11865 NAD83 scalar provenance remains unchanged."
+    },
+    {
+      "institutions": [
+        "I165779595"
+      ],
+      "provider": "The University of Melbourne",
+      "license": "Restricted website terms; no broad redistribution grant verified",
+      "status": "broader-distribution-blocked-pending-permission-or-legal-basis",
+      "terms": "https://www.unimelb.edu.au/legal/website-terms",
+      "requirements": "Copyright © The University of Melbourne 1994 - 2017. Private noncommercial study allowance is limited; no automated retrieval without permission. Obtain written grant or counsel-supported statutory/contractual basis before broader reuse; no new scraping."
+    }
+  ],
+  "evidence_sha256": {
+    "canada_catalogue_response": "bf680627325c7bf4c644c5afed59222749d3c528ba84f75cc6fd8979b1769c60",
+    "canada_licence_page": "86cd4537f556b52d41f25b60b6f4d685e55ac532786fc99a4ac621494516506b"
+  }
+}

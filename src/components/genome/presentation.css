@@ -1,0 +1,23 @@
+/* Presentation changes the viewport, never the graph, force layout or materials. */
+.presentation-toggle kbd,.presentation-exit kbd { font:inherit; font-size:11px; color:#b3bed4; border:1px solid #acb8dc30; border-radius:3px; padding:1px 5px; }
+.presentation-toggle { margin-left:5px; }
+.vandy-ui[data-interface].connectome.is-presenting .network-layer { inset:0; }
+.vandy-ui[data-interface].connectome.is-presenting :is(.workspace-header,.workspace-nav,.scene-title,.workspace-tools,.explore-dock,.stage-status,.discipline-key,.connectome-legend-toggle,.profile,.coverage-panel,.app-footer,.interaction-hint) { display:none; }
+.vandy-ui[data-interface].connectome.is-presenting .scene-controls { left:50%; bottom:66px; }
+.vandy-ui[data-interface].connectome.is-presenting .scene-controls :is(.signal-button,[aria-label="Pause layout"],[aria-label="Resume layout"]) { display:none; }
+.presentation-heading { position:absolute; z-index:25; left:30px; top:26px; display:flex; align-items:baseline; gap:14px; padding:9px 13px; border-radius:6px; background:#0c101cdb; pointer-events:none; }
+.presentation-heading strong { font-size:21px; font-weight:550; color:#e9e4ff; letter-spacing:-.6px; }
+.presentation-heading span { color:#b9c4d9; font-size:14px; }
+.presentation-exit { position:absolute; right:30px; top:26px; z-index:30; display:flex; align-items:center; gap:10px; border:1px solid #a9b2d536; border-radius:6px; background:#121725ed; color:#e5e6f7; padding:11px 15px; font-size:14px; }
+.presentation-exit:hover { background:#25243b; border-color:#baa4fa70; }
+.presentation-context { position:absolute; z-index:25; bottom:19px; inset-inline:30px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 20px; color:#c0cbe0; font-size:12px; pointer-events:none; text-shadow:0 1px 4px #000; }
+.presentation-context span:last-child { color:#aebbd1; }
+@media(max-width:700px) {
+ .presentation-heading { left:14px; top:16px; padding:8px; }
+ .presentation-heading span { display:none; }
+ .presentation-heading strong { font-size:18px; }
+ .presentation-exit { right:14px; top:16px; font-size:12px; padding:10px; }
+ .presentation-exit kbd { display:none; }
+ .presentation-context { inset-inline:18px; bottom:17px; font-size:11px; line-height:1.6; }
+ .vandy-ui[data-interface].connectome.is-presenting .scene-controls { bottom:107px; }
+}
