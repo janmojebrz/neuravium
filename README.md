@@ -1,20 +1,22 @@
 # Neuravium
 
-**A 3D map of how Vanderbilt researchers connect, built from 173,206 real publications.**
+**Explore Vanderbilt research through 173,206 OpenAlex records.**
 
-**Live site:** https://neuravium.northcentralus.cloudapp.azure.com/
+[Open the interactive map](https://neuravium.northcentralus.cloudapp.azure.com/) · [How the data works](data/README.md) · [Run locally](#run-locally)
 
 ![Neuravium research connectome](docs/screenshot.jpg)
 
-Search any researcher, click a node, and see their real papers, topics and coauthors. Every node and link comes from a source record in [OpenAlex](https://openalex.org). Nothing is invented or inferred.
+**Try it.** Search for a researcher, select a coauthor and inspect the papers they share. The 3D view shows a subset of the network so it stays responsive. Name search covers the full index.
+
+Coauthorship links come from [OpenAlex](https://openalex.org) bylines. The Discovery views rank potential connections separately and show the evidence behind each suggestion.
 
 ## What it does
 
-- **Research connectome.** An interactive 3D network of researchers and their coauthorship links (Three.js, WebGL). It shows 240 to 800 researchers at a time, and search covers all 423,302 researcher IDs in the index.
+- **Research connectome.** An interactive 3D network of researchers and their coauthorship links (Three.js, WebGL). It shows 240 to 800 researchers at a time, with a limit of 2,400 visible links.
 - **Researcher profiles.** Publications, topics, affiliations and coauthors, loaded on demand from a local SQLite index.
 - **Collaboration atlas.** Chord diagram of which fields publish together, with the papers behind every ribbon.
 - **Global footprint, Evolution and Latest research.** Country-level collaboration, topic trends over time, and recent papers with source dates.
-- **Discovery.** Explainable suggestions: similar-interest researchers who have never published together, cross-field connectors, and mentor leads for undergraduates. Each suggestion shows its formula and supporting papers.
+- **Discovery.** Explainable suggestions: researchers with similar interests and no shared work in this index, cross-field connectors, and mentor leads for undergraduates. Each suggestion shows its formula and supporting papers.
 
 ## How it works
 
@@ -32,7 +34,7 @@ More detail: [architecture](docs/ARCHITECTURE.md), [data methodology](docs/DATA_
 - **Slow 3D camera.** Rotating and zooming ran at about 35 FPS. A demand-driven 60 Hz render scheduler, plus lower bloom resolution only while the camera moves, brought it to about 60 FPS on my laptop without removing any visual effect.
 - **503 errors on a 1 GiB server.** The viewer fired too many parallel requests and the small VM ran out of headroom. Capping upstream requests at 8 at a time fixed it, and a 47-check live test now guards it.
 - **Identity is messy.** OpenAlex can split one person into several IDs or merge two people into one. The app never merges people by name, labels source IDs as unverified, and flags 4,907 known ORCID conflicts instead of hiding them.
-- **Counting honestly.** 173,175 records are not 173,175 peer-reviewed papers. The app shows the 25 work types, including 9 retraction notices, and separates undated and future-dated records instead of silently counting them.
+- **Counting honestly.** The 173,206 records in this release include multiple work types, including retraction notices. The coverage panel distinguishes work types and flags date limitations so readers can interpret the total.
 
 ## Data and rights
 
@@ -45,15 +47,17 @@ Independent, unofficial project. Not affiliated with or endorsed by Vanderbilt U
 
 ## Run locally
 
-Requires Node.js 24, npm 11 and Python 3.10+. The full 173k-publication corpus uses the `--full` mode described in [scripts/data/README.md](scripts/data/README.md).
+Use Node.js 24, npm 11 and Python 3.10+ from the repository root. The hosted index is too large to include here. On a fresh clone, generate a local sample before starting the app. This updates the local dataset pointer in [data/active.json](data/active.json).
 
 ```sh
 npm ci
-python3 scripts/data/collect.py --expand --activate   # builds a 10,000-work sample from OpenAlex, free, no key needed
-npm run dev                                          # http://localhost:3000
+python3 scripts/data/collect.py --expand --activate
+npm run dev
 ```
 
-Validation: `npm run validate` runs Python tests, ESLint, strict TypeScript, a production build and Node tests. Some tests need a local data snapshot.
+Open [localhost:3000](http://localhost:3000). The sample targets 10,000 records. Collection needs network access and is subject to OpenAlex limits. See the [pipeline guide](scripts/data/README.md) for resuming a run and the separate full collection process.
+
+**Validation.** `npm run validate` runs Python tests, ESLint, strict TypeScript, a production build and Node tests. Some tests need a local data snapshot.
 
 ## Built with
 
